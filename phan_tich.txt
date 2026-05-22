@@ -1,0 +1,8 @@
+Ưu điểm của JSON Log
+
+- JSON log có cấu trúc rõ ràng:
+- Có thể parse trực tiếp các field để filter, search và thống kê tự động.
+
+- JSON log hỗ trợ monitoring và visualization tốt hơn:
+  Dữ liệu dạng JSON dễ dàng dùng để xây dựng dashboard realtime, biểu đồ lỗi theo thời gian,
+  thống kê số lượng ERROR/WARN
